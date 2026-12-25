@@ -1,0 +1,23 @@
+name: APK
+on: [push, workflow_dispatch]
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: 21
+      - run: |
+          V=$(grep -o 'gradle-[0-9.]*-' gradle/wrapper/gradle-wrapper.properties | cut -d- -f2 || true)
+          V=${V:-9.3.1}
+          wget -q https://services.gradle.org/distributions/gradle-$V-bin.zip
+          unzip -q gradle-$V-bin.zip -d /tmp
+          [ -f .env ] || cp .env.example .env
+          [ -f debug.keystore ] || keytool -genkeypair -keystore debug.keystore -storepass android -keypass android -alias androiddebugkey -keyalg RSA -validity 10000 -dname CN=Debug
+          /tmp/gradle-$V/bin/gradle :app:assembleDebug
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GameDock
+          path: app/build/outputs/apk/debug/*.apk

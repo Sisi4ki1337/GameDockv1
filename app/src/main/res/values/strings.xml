@@ -1,0 +1,55 @@
+<resources>
+    <string name="app_name">GameDock</string>
+
+    <!-- Main single screen -->
+    <string name="main_subtitle">720p • 30 FPS • 4 Мбит/с • Без звука • UHID</string>
+    <string name="btn_usb">USB</string>
+    <string name="btn_usb_refresh">Обновить USB</string>
+    <string name="btn_usb_grant">Разрешить USB</string>
+    <string name="btn_wifi">Wi-Fi</string>
+    <string name="btn_log">Лог</string>
+    <string name="btn_cancel">Отмена</string>
+
+    <!-- Statuses -->
+    <string name="usb_section_title">Подключение по USB</string>
+    <string name="usb_waiting">Телефон по USB не найден. Включите «Отладка по USB» на телефоне.</string>
+    <string name="usb_found_granted">Найден: %1$s (%2$s) — USB разрешён</string>
+    <string name="usb_found_need_perm">Найден: %1$s (%2$s) — нужно разрешение USB</string>
+    <string name="wifi_section_title">Подключение по Wi-Fi (ADB)</string>
+    <string name="wifi_ip_label">IP телефона</string>
+    <string name="wifi_ip_hint">192.168.1.50</string>
+    <string name="wifi_port_label">Порт</string>
+    <string name="wifi_port_hint">5555</string>
+
+    <!-- Connection status banner -->
+    <string name="status_idle">Готово к подключению</string>
+    <string name="status_usb_permission">Запрос разрешения USB на ТВ…</string>
+    <string name="status_adb_connect">Подключение ADB и проверка ключей RSA…</string>
+    <string name="status_allow_phone">Нажмите «Разрешить отладку по USB» на телефоне</string>
+    <string name="status_start_scrcpy">Запуск scrcpy-server v2.4 (720p, 30 FPS, 4 Мбит/с)…</string>
+
+    <!-- Stream screen -->
+    <string name="stream_waiting_video">Ожидание видеопотока 720p H.264…</string>
+    <string name="stream_capture_active">Курсор захвачен • Выход: Ctrl+Alt</string>
+    <string name="stream_btn_back">Назад</string>
+    <string name="stream_btn_home">Домой</string>
+    <string name="stream_btn_menu">Меню</string>
+    <string name="stream_btn_capture">Захват</string>
+    <string name="stream_btn_release">Отпустить</string>
+    <string name="stream_btn_disconnect">Отключить</string>
+    <string name="stream_btn_hide_panel">Скрыть</string>
+    <string name="stream_btn_show_panel">Панель</string>
+
+    <!-- Log screen -->
+    <string name="log_title">Лог подключений и ошибок</string>
+    <string name="log_copy">Копировать</string>
+    <string name="log_copied">Лог скопирован в буфер обмена</string>
+    <string name="log_clear">Очистить</string>
+    <string name="log_back">Назад</string>
+    <string name="log_empty">Записей пока нет</string>
+
+    <!-- Content descriptions -->
+    <string name="cd_usb_icon">USB</string>
+    <string name="cd_wifi_icon">Wi-Fi</string>
+    <string name="cd_log_icon">Лог</string>
+</resources>

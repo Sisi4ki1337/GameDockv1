@@ -1,0 +1,6 @@
+{
+  "name": "GameDock",
+  "description": "ТВ-док для трансляции экрана Android-смартфона по USB с управлением клавиатурой и мышью",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
